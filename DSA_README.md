@@ -45,7 +45,7 @@ Browse the automatically maintained problem index below. The DSA GitHub Actions 
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 47
+**Total problem folders:** 48
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -66,6 +66,7 @@ Browse the automatically maintained problem index below. The DSA GitHub Actions 
 - [Rearrange Array Elements By Sign](./2271-rearrange-array-elements-by-sign)
 - [Find Subarrays With Equal Sum](./2480-find-subarrays-with-equal-sum)
 - [Missing Number](./268-missing-number)
+- [Next Permutation](./31-next-permutation)
 - [Search In Rotated Sorted Array](./33-search-in-rotated-sorted-array)
 - [Find First And Last Position Of Element In Sorted Array](./34-find-first-and-last-position-of-element-in-sorted-array)
 - [Search Insert Position](./35-search-insert-position)
@@ -99,10 +100,10 @@ Browse the automatically maintained problem index below. The DSA GitHub Actions 
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`0b5a6a0`](https://github.com/Chakaliprakash/Dsa_Java/commit/0b5a6a0996822278c8086a7ed80bfcd334b37a5c)
-- **Problem:** [Rearrange Array Elements By Sign](./2271-rearrange-array-elements-by-sign)
-- **Message:** Time: 3 ms (100.00%) \| Memory: 175 MB (58.23%) - LeetSync
-- **Date:** 2026-11-27T07:30:15+05:30
+- **Commit:** [`363d9af`](https://github.com/Chakaliprakash/Dsa_Java/commit/363d9af6680e7199bfd10f719894131f3eb6df95)
+- **Problem:** [Next Permutation](./31-next-permutation)
+- **Message:** Time: 1 ms (64.81%) \| Memory: 43.8 MB (95.04%) - LeetSync
+- **Date:** 2026-12-10T06:09:22+05:30
 
 <!-- AUTO-README:END -->
 
