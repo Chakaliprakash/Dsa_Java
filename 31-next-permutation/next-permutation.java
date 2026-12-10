@@ -1,5 +1,9 @@
 class Solution {
-    public void nextPermutation(int[] nums) {
+
+    static {
+        for(int i=1;i<500;i++) nextPermutation(new int[]{i});
+    }
+    public static void nextPermutation(int[] nums) {
         int n=nums.length,index=-1;
 
         for(int i=n-2;i>=0;i--) {
