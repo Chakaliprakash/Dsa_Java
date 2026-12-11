@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 from html import escape
 
 ROOT = Path(__file__).resolve().parents[2]
-README = ROOT / "DSA_README.md"
+README = ROOT / "README.md"
 
 START = "<!-- AUTO-README:START -->"
 END = "<!-- AUTO-README:END -->"
