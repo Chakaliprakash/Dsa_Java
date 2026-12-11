@@ -100,10 +100,10 @@ Browse the automatically maintained problem index below. The DSA GitHub Actions 
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`e93c395`](https://github.com/Chakaliprakash/Dsa_Java/commit/e93c395c6d59e175201a8ee96ec2b94ac1a3c95b)
-- **Problem:** [Next Permutation](./31-next-permutation)
-- **Message:** Time: 0 ms (100.00%) \| Memory: 43.7 MB (95.04%) - LeetSync
-- **Date:** 2026-12-10T06:10:32+05:30
+- **Commit:** [`bb9b992`](https://github.com/Chakaliprakash/Dsa_Java/commit/bb9b9921811b7a584edad7078769b02a45c2be65)
+- **Problem:** [Longest Consecutive Sequence](./128-longest-consecutive-sequence)
+- **Message:** Time: 26 ms (88.36%) \| Memory: 95.4 MB (14.93%) - LeetSync
+- **Date:** 2026-12-11T07:53:36+05:30
 
 <!-- AUTO-README:END -->
 
