@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:111827,55:164e63,100:0f766e&text=Dsa_Java&fontColor=ffffff&fontSize=38&fontAlignY=42&desc=Project%20Overview%20%7C%20Prakash%20Chakali&descAlignY=67&descSize=14" width="100%" alt="Dsa_Java banner"/>
+
+[![Stars](https://img.shields.io/github/stars/Chakaliprakash/Dsa_Java?style=flat-square)](https://github.com/Chakaliprakash/Dsa_Java/stargazers) [![Forks](https://img.shields.io/github/forks/Chakaliprakash/Dsa_Java?style=flat-square)](https://github.com/Chakaliprakash/Dsa_Java/forks) [![Last Commit](https://img.shields.io/github/last-commit/Chakaliprakash/Dsa_Java?style=flat-square)](https://github.com/Chakaliprakash/Dsa_Java/commits)
+
 # Java DSA Practice
 
 <p><em>A structured Java 21 problem-solving library covering data structures, algorithms, coding patterns, and competitive programming practice.</em></p>
