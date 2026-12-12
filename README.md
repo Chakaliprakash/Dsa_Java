@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:102A43,50:146C94,100:19A7A0&text=JAVA%20DSA%20JOURNEY&fontColor=FFFFFF&fontSize=38&fontAlignY=38&desc=Learn%20%E2%80%A2%20Solve%20%E2%80%A2%20Build&descAlignY=60&descSize=15" width="100%" alt="Java DSA Journey"/>
-
 # Java DSA Practice
 
-**A focused log of problem-solving with Java 21.**
+<p><em>A structured Java 21 problem-solving library covering data structures, algorithms, coding patterns, and competitive programming practice.</em></p>
 
-<a href="https://github.com/Chakaliprakash/Dsa_Java"><img src="https://img.shields.io/badge/Repository-Dsa__Java-183153?style=for-the-badge&logo=github" alt="Repository"/></a>
-<a href="https://github.com/Chakaliprakash/Dsa_Java/actions/workflows/update-readme.yml"><img src="https://img.shields.io/github/actions/workflow/status/Chakaliprakash/Dsa_Java/update-readme.yml?branch=main&style=for-the-badge&label=README%20automation" alt="README automation"/></a>
-<a href="https://codeforces.com/profile/PrakashChakali12"><img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile"/></a>
+[Repository](https://github.com/Chakaliprakash/Dsa_Java) · [Issues](https://github.com/Chakaliprakash/Dsa_Java/issues) · [Developer portfolio](https://prakash-chakali-portfolio.vercel.app/)
+
+<sub>Prakash Chakali · Project documentation</sub>
 
 </div>
 
@@ -123,3 +121,4 @@ Codeforces submissions have their own dashboard. CFPusher output is kept separat
 <sub>Maintained by <a href="https://github.com/Chakaliprakash">Prakash Chakali</a> · Java DSA</sub>
 
 </div>
+
