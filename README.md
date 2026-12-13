@@ -33,7 +33,7 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 48
+**Total problem folders:** 49
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -74,6 +74,7 @@ The section below is generated from Java solution folders. New qualifying proble
 - [Sqrtx](./69-sqrtx)
 - [Climbing Stairs](./70-climbing-stairs)
 - [Intersection Of Two Sorted Arrays](./706-intersection-of-two-sorted-arrays)
+- [Set Matrix Zeroes](./73-set-matrix-zeroes)
 - [Sort Colors](./75-sort-colors)
 - [Minimum Window Substring](./76-minimum-window-substring)
 - [Subsets](./78-subsets)
@@ -88,10 +89,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`bb9b992`](https://github.com/Chakaliprakash/Dsa_Java/commit/bb9b9921811b7a584edad7078769b02a45c2be65)
-- **Problem:** [Longest Consecutive Sequence](./128-longest-consecutive-sequence)
-- **Message:** Time: 26 ms (88.36%) \| Memory: 95.4 MB (14.93%) - LeetSync
-- **Date:** 2026-12-11T07:53:36+05:30
+- **Commit:** [`3c9ae6e`](https://github.com/Chakaliprakash/Dsa_Java/commit/3c9ae6e05a495bd5b3e4065ba08d2a15d3f1dcd6)
+- **Problem:** [Set Matrix Zeroes](./73-set-matrix-zeroes)
+- **Message:** Time: 1 ms (99.97%) \| Memory: 47 MB (76.33%) - LeetSync
+- **Date:** 2026-12-13T16:51:21+05:30
 
 <!-- AUTO-README:END -->
 
