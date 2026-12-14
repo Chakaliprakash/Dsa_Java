@@ -33,7 +33,7 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 51
+**Total problem folders:** 52
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -71,6 +71,7 @@ The section below is generated from Java solution folders. New qualifying proble
 - [Spiral Matrix](./54-spiral-matrix)
 - [Single Element In A Sorted Array](./540-single-element-in-a-sorted-array)
 - [Jump Game](./55-jump-game)
+- [Subarray Sum Equals K](./560-subarray-sum-equals-k)
 - [Unique Paths](./62-unique-paths)
 - [Unique Paths Ii](./63-unique-paths-ii)
 - [Sqrtx](./69-sqrtx)
@@ -91,10 +92,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`603e2e3`](https://github.com/Chakaliprakash/Dsa_Java/commit/603e2e3fb42a03ef8b4bbb6c10c36bc212c50e70)
-- **Problem:** [Spiral Matrix](./54-spiral-matrix)
-- **Message:** Time: 0 ms (100.00%) \| Memory: 42 MB (96.08%) - LeetSync
-- **Date:** 2026-12-14T06:37:38+05:30
+- **Commit:** [`de380c8`](https://github.com/Chakaliprakash/Dsa_Java/commit/de380c86d913a5f53177a731b2dc60fe274ae590)
+- **Problem:** [Subarray Sum Equals K](./560-subarray-sum-equals-k)
+- **Message:** Time: 25 ms (69.58%) \| Memory: 47.8 MB (89.99%) - LeetSync
+- **Date:** 2026-12-14T09:16:22+05:30
 
 <!-- AUTO-README:END -->
 
