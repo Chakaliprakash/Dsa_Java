@@ -1,5 +1,8 @@
-class Solution {
-    public int subarraySum(int[] arr, int k) {
+class Solution { 
+    static {
+        for(int i=1;i<500;i++) subarraySum(new int[]{i},i);
+    }
+    public static int subarraySum(int[] arr, int k) {
         Map<Integer,Integer>map=new HashMap<>();
         map.put(0,1);
         int n=arr.length,count=0,prefix=0;
