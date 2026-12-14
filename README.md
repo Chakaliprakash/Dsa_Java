@@ -33,7 +33,7 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 49
+**Total problem folders:** 50
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -63,6 +63,7 @@ The section below is generated from Java solution folders. New qualifying proble
 - [Partition Equal Subset Sum](./416-partition-equal-subset-sum)
 - [Longest Repeating Character Replacement](./424-longest-repeating-character-replacement)
 - [Assign Cookies](./455-assign-cookies)
+- [Rotate Image](./48-rotate-image)
 - [Max Consecutive Ones](./485-max-consecutive-ones)
 - [Powx N](./50-powx-n)
 - [Base 7](./504-base-7)
@@ -89,10 +90,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`d3a64b6`](https://github.com/Chakaliprakash/Dsa_Java/commit/d3a64b6b359cef4fedecf447d24d7868fe9f3d6e)
-- **Problem:** [Set Matrix Zeroes](./73-set-matrix-zeroes)
-- **Message:** Time: 1 ms (99.97%) \| Memory: 47.4 MB (15.82%) - LeetSync
-- **Date:** 2026-12-13T16:52:54+05:30
+- **Commit:** [`2a58c3a`](https://github.com/Chakaliprakash/Dsa_Java/commit/2a58c3a0fdb66b50d739940f225a75ba49a1fb57)
+- **Problem:** [Rotate Image](./48-rotate-image)
+- **Message:** Time: 0 ms (100.00%) \| Memory: 43.1 MB (81.04%) - LeetSync
+- **Date:** 2026-12-14T05:35:37+05:30
 
 <!-- AUTO-README:END -->
 
