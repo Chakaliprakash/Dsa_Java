@@ -92,10 +92,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`de380c8`](https://github.com/Chakaliprakash/Dsa_Java/commit/de380c86d913a5f53177a731b2dc60fe274ae590)
+- **Commit:** [`64c0d63`](https://github.com/Chakaliprakash/Dsa_Java/commit/64c0d63a278a169aaa3ff3bec63f43c98f7f3021)
 - **Problem:** [Subarray Sum Equals K](./560-subarray-sum-equals-k)
-- **Message:** Time: 25 ms (69.58%) \| Memory: 47.8 MB (89.99%) - LeetSync
-- **Date:** 2026-12-14T09:16:22+05:30
+- **Message:** Time: 12 ms (99.97%) \| Memory: 48.1 MB (64.27%) - LeetSync
+- **Date:** 2026-12-14T09:17:17+05:30
 
 <!-- AUTO-README:END -->
 
