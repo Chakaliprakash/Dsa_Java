@@ -33,7 +33,7 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 50
+**Total problem folders:** 51
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -68,6 +68,7 @@ The section below is generated from Java solution folders. New qualifying proble
 - [Powx N](./50-powx-n)
 - [Base 7](./504-base-7)
 - [Maximum Subarray](./53-maximum-subarray)
+- [Spiral Matrix](./54-spiral-matrix)
 - [Single Element In A Sorted Array](./540-single-element-in-a-sorted-array)
 - [Jump Game](./55-jump-game)
 - [Unique Paths](./62-unique-paths)
@@ -90,10 +91,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`2a58c3a`](https://github.com/Chakaliprakash/Dsa_Java/commit/2a58c3a0fdb66b50d739940f225a75ba49a1fb57)
-- **Problem:** [Rotate Image](./48-rotate-image)
-- **Message:** Time: 0 ms (100.00%) \| Memory: 43.1 MB (81.04%) - LeetSync
-- **Date:** 2026-12-14T05:35:37+05:30
+- **Commit:** [`603e2e3`](https://github.com/Chakaliprakash/Dsa_Java/commit/603e2e3fb42a03ef8b4bbb6c10c36bc212c50e70)
+- **Problem:** [Spiral Matrix](./54-spiral-matrix)
+- **Message:** Time: 0 ms (100.00%) \| Memory: 42 MB (96.08%) - LeetSync
+- **Date:** 2026-12-14T06:37:38+05:30
 
 <!-- AUTO-README:END -->
 
