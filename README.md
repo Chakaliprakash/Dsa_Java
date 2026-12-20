@@ -33,13 +33,14 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 52
+**Total problem folders:** 53
 
 <!-- Problem links are generated from folders containing Java files. -->
 
 - [Max Consecutive Ones Iii](./1046-max-consecutive-ones-iii)
 - [Capacity To Ship Packages Within D Days](./1056-capacity-to-ship-packages-within-d-days)
 - [Pascals Triangle](./118-pascals-triangle)
+- [Pascals Triangle Ii](./119-pascals-triangle-ii)
 - [Triangle](./120-triangle)
 - [Best Time To Buy And Sell Stock](./121-best-time-to-buy-and-sell-stock)
 - [Longest Consecutive Sequence](./128-longest-consecutive-sequence)
@@ -92,10 +93,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`64c0d63`](https://github.com/Chakaliprakash/Dsa_Java/commit/64c0d63a278a169aaa3ff3bec63f43c98f7f3021)
-- **Problem:** [Subarray Sum Equals K](./560-subarray-sum-equals-k)
-- **Message:** Time: 12 ms (99.97%) \| Memory: 48.1 MB (64.27%) - LeetSync
-- **Date:** 2026-12-14T09:17:17+05:30
+- **Commit:** [`c61d1cb`](https://github.com/Chakaliprakash/Dsa_Java/commit/c61d1cbff27ab8f4ba98d61a3274db02a26e163f)
+- **Problem:** [Pascals Triangle Ii](./119-pascals-triangle-ii)
+- **Message:** Time: 0 ms (100.00%) \| Memory: 41.6 MB (93.87%) - LeetSync
+- **Date:** 2026-12-21T05:23:25+05:30
 
 <!-- AUTO-README:END -->
 
