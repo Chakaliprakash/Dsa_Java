@@ -2,9 +2,9 @@
 import java.util.*;
 
 class Solution {
-    static {
-        for(int i=1;i<500;i++) generate(i);
-    }
+    // static {
+    //     for(int i=1;i<500;i++) generate(i);
+    // }
     public static List<List<Integer>> generate(int numRows) {
 
         List<List<Integer>> result = new ArrayList<>();
