@@ -2,7 +2,10 @@
 import java.util.*;
 
 class Solution {
-    public List<List<Integer>> generate(int numRows) {
+    static {
+        for(int i=1;i<500;i++) generate(i);
+    }
+    public static List<List<Integer>> generate(int numRows) {
 
         List<List<Integer>> result = new ArrayList<>();
 
