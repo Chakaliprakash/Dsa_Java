@@ -93,10 +93,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`c61d1cb`](https://github.com/Chakaliprakash/Dsa_Java/commit/c61d1cbff27ab8f4ba98d61a3274db02a26e163f)
-- **Problem:** [Pascals Triangle Ii](./119-pascals-triangle-ii)
-- **Message:** Time: 0 ms (100.00%) \| Memory: 41.6 MB (93.87%) - LeetSync
-- **Date:** 2026-12-21T05:23:25+05:30
+- **Commit:** [`a475406`](https://github.com/Chakaliprakash/Dsa_Java/commit/a475406c6b67be3a154f645811719e4cf0524bf7)
+- **Problem:** [Pascals Triangle](./118-pascals-triangle)
+- **Message:** Time: 534 ms (0.83%) \| Memory: 98 MB (5.70%) - LeetSync
+- **Date:** 2026-12-21T05:27:05+05:30
 
 <!-- AUTO-README:END -->
 
