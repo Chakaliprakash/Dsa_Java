@@ -33,7 +33,7 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 📚 Automatically Updated Problems
 
-**Total problem folders:** 53
+**Total problem folders:** 54
 
 <!-- Problem links are generated from folders containing Java files. -->
 
@@ -53,6 +53,7 @@ The section below is generated from Java solution folders. New qualifying proble
 - [Contains Duplicate](./217-contains-duplicate)
 - [Generate Parentheses](./22-generate-parentheses)
 - [Rearrange Array Elements By Sign](./2271-rearrange-array-elements-by-sign)
+- [Majority Element Ii](./229-majority-element-ii)
 - [Find Subarrays With Equal Sum](./2480-find-subarrays-with-equal-sum)
 - [Missing Number](./268-missing-number)
 - [Next Permutation](./31-next-permutation)
@@ -93,10 +94,10 @@ The section below is generated from Java solution folders. New qualifying proble
 
 ## 🔄 Latest Commit
 
-- **Commit:** [`a8dd67d`](https://github.com/Chakaliprakash/Dsa_Java/commit/a8dd67d9f65320a3cacc438e32dad8a18ee337b1)
-- **Problem:** [Pascals Triangle](./118-pascals-triangle)
-- **Message:** Time: 1 ms (97.99%) \| Memory: 43.1 MB (30.11%) - LeetSync
-- **Date:** 2026-12-21T05:27:21+05:30
+- **Commit:** [`4dd0f42`](https://github.com/Chakaliprakash/Dsa_Java/commit/4dd0f42035be738e6096963e5aed96726a200980)
+- **Problem:** [Majority Element Ii](./229-majority-element-ii)
+- **Message:** Time: 15 ms (30.17%) \| Memory: 51.4 MB (86.12%) - LeetSync
+- **Date:** 2026-12-21T06:25:06+05:30
 
 <!-- AUTO-README:END -->
 
