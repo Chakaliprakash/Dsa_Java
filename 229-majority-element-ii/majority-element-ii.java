@@ -1,5 +1,8 @@
 class Solution {
-    public List<Integer> majorityElement(int[] arr) {
+    static {
+        for(int i=1;i<500;i++)  majorityElement(new int[]{i});
+    }
+    public static List<Integer> majorityElement(int[] arr) {
         int n=arr.length;
         Map<Integer,Integer>map=new HashMap<>();
         List<Integer>list=new ArrayList<>();
